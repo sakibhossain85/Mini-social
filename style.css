@@ -1,0 +1,92 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #f2f2f2;
+}
+
+header {
+  background: #1877f2;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+header p {
+  margin: 0;
+  font-size: 13px;
+}
+
+.container {
+  padding: 15px;
+}
+
+.box {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #1877f2;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.hidden {
+  display: none;
+}
+
+.post {
+  border-bottom: 1px solid #eee;
+  padding: 10px 0;
+}
+
+.post img {
+  width: 100%;
+  margin-top: 8px;
+  border-radius: 8px;
+  max-height: 220px;
+  object-fit: cover;
+}
+
+.post .name {
+  font-weight: bold;
+}
+
+.likeBtn {
+  background: #28a745;
+  margin-top: 8px;
+}
+
+.commentBtn {
+  background: #ff9800;
+  margin-top: 8px;
+}
+
+.logoutBtn {
+  background: #dc3545;
+}
+
+.commentBox {
+  background: #f9f9f9;
+  padding: 8px;
+  border-radius: 8px;
+  margin-top: 8px;
+  font-size: 14px;
+}

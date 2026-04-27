@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mini Social (Firebase)</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Firebase SDK -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+</head>
+<body>
+
+<header>
+  <h2>Mini Social</h2>
+  <p>Online Social Platform (Firebase)</p>
+</header>
+
+<div class="container">
+
+  <!-- LOGIN -->
+  <div class="box" id="loginBox">
+    <h3>Login</h3>
+    <input type="text" id="username" placeholder="Enter your name">
+    <button onclick="login()">Login</button>
+  </div>
+
+  <!-- MAIN APP -->
+  <div class="hidden" id="mainApp">
+
+    <div class="box">
+      <h3>Create Post</h3>
+      <textarea id="postText" placeholder="What's on your mind?"></textarea>
+      <input type="text" id="postImg" placeholder="Image URL (optional)">
+      <button onclick="createPost()">Post</button>
+    </div>
+
+    <div class="box">
+      <h3>News Feed</h3>
+      <div id="feed"></div>
+    </div>
+
+    <button class="logoutBtn" onclick="logout()">Logout</button>
+  </div>
+
+</div>
+
+<script src="firebase.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
